@@ -1,0 +1,10 @@
+{
+  "name": "travel-weather-embed",
+  "version": "1.0.0",
+  "description": "Free embeddable climate card by WorldWeatherWeb",
+  "main": "widget.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --check widget.js && node --test test/*.test.mjs"
+  }
+}
